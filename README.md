@@ -1,0 +1,2 @@
+# Array-
+Practical program 
